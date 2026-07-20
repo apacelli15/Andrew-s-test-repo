@@ -1,0 +1,5 @@
+scripts/*.log
+.mcp_port
+.mcp_token
+__pycache__/
+*.pyc
